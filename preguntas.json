@@ -1,968 +1,359 @@
 [
     {
-        "pregunta": "Un jugador escupe al arbitro estando el balon en juego y dentro del terreno de juego. ¿Qué decisión toma?",
-        "a": "Lo expulsa y reanuda con tiro libre indirecto, directo o penalti a favor del adversario.",
-        "b": "Lo expulsa y reanuda con un tiro libre indirecto a favor del equipo adversario.",
-        "c": "Lo expulsa y reanuda con un tiro libre directo o penalti a favor del adversario.",
+        "pregunta": "Lo principal es garantizar que se pueda usar durante un periodo de tiempo prolongado.",
+        "a": "FIFA Basic",
+        "b": "FIFA Quality",
+        "c": "FIFA Quality Pro",
+        "correcta": "b"
+    },
+    {
+        "pregunta": "¿Qué distintivo sustituye al International Match Standard (IMS)?",
+        "a": "FIFA Basic",
+        "b": "FIFA Quality",
+        "c": "FIFA Quality Pro",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "¿Qué reglas tienen modificaciones en la temporada 2026-2027?",
+        "a": "Reglas 3, 4, 5, 6, 8, 10, 12, 14, 15 y 16, además del protocolo del VAR.",
+        "b": "Reglas 2, 4, 5, 7, 9, 11, 13, 14 y 17.",
+        "c": "Reglas 1, 3, 6, 8, 10, 12 y 15.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "¿Cuántas confederaciones existen?",
+        "a": "Seis",
+        "b": "Tres",
+        "c": "Dos",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "Fases del juego caracterizada por su inminencia potencial de cara a la portería contraria.",
+        "a": "DOGSO",
+        "b": "Ocasión manifiesta de gol",
+        "c": "Ataque prometedor",
         "correcta": "c"
     },
     {
-        "pregunta": "De acuerdo con las Reglas de Juego, el árbitro puede amonestar a…",
-        "a": "jugadores, suplentes, sustituidos y miembros del cuerpo técnico.",
-        "b": "miembros del cuerpo técnico de ambos equipos, jugadores y suplentes.",
-        "c": "jugadores, suplentes y jugadores sustituidos.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Cúal de las siguientes afirmaciones sobre los deberes del árbitro asistente es falsa?",
-        "a": "Indicar cuando el balón ha traspasado su totalidad las líneas que delimitan el terreno de juego.",
-        "b": "Señalar una falta independientemente de donde se cometa.",
-        "c": "Indicar cuando se debe esa sancionar a un jugador por esta en posición de fuera de juego.",
+        "pregunta": "Salvo por la longitud de las mangas, las camisetas de todos los jugadores de un equipo serán iguales.",
+        "a": "Verdadero.",
+        "b": "Falso.",
+        "c": "Verdadero, siempre que los jugadores tengan el mismo dorsal.",
         "correcta": "b"
     },
     {
-        "pregunta": "Un jugador ejecuta rápidamente un tiro libre. Un adversario que está a menos de 9,15 metros, impide deliberadamente que saque rápido. ¿Qué decisión toma el árbitro?",
-        "a": "Amonesta al adversario en la siguiente interrupción del juego por retrasar la reanudación del juego.",
-        "b": "Amonesta al adversario y manda  a repetir el tiro libre, salvo que pueda aplicar ventaja.",
-        "c": "Deja que el juego continue.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un jugador que ha salido fuera del terreno de juego para poner en orden su equipamiento entra en el mismo estando el balón de posesión de su equipo, sin interferir y sin la autorización del árbitro. ¿Qué decisión toma este?",
-        "a": "El árbitro detiene el juego y amonesta al jugador por volver a entrar en el terreno de juego sin su permiso. Concede un tiro libre indirecto, a favor del equipo adversario, a ejecutarse de donde se cometió la infracción.",
-        "b": "El árbitro detiene el juego, amonesta al jugador por volver a entrar en el terreno de juego sin su permiso y concede un tiro libre indirecto, a favor del equipo adversario, a ejecutarse donde el balón se encontraba cuando el juego fue detenido.",
-        "c": "El árbitro detiene el juego coma molesta al jugador por conducta antideportiva y concede un tiro libre coma a favor del equipo adversario como ejecutarse de donde se cometió la infracción.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un balón entra en una meta tras rebotar accidentalmente en el árbitro. ¿Es válido el gol?",
-        "a": "No; el juego se reanuda con un balón a tierra.",
-        "b": "Sí, salvo si el balón viene de un tiro libre indirecto o saque de banda.",
-        "c": "Sí, siempre y cuando no haya habido falta o infracción del equipo que lo consigue y el balón estuviese previamente en juego.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Puede el árbitro mostrar la tarjeta amarilla o roja a un jugador en el vestuario?",
-        "a": "Sí, siempre.",
-        "b": "Sí, e informará a los oficiales de su equipo.",
-        "c": "No.",
+        "pregunta": "Los jugadores tienen la responsabilidad de llevar espinilleras de tamaño apropiado y fabricadas con el material idóneo para que ofrezcan una protección razonable.",
+        "a": "Falso.",
+        "b": "Verdadero.",
+        "c": "No es del todo correcta.",
         "correcta": "c"
     },
     {
-        "pregunta": "El árbitro muestra una tarjeta amarilla a un jugador por una zancadilla temeraria. Dicha amonestación es la segunda, siendo expulsado el jugador infractor. En ese momento, el árbitro asistente más cercano advierte al árbitro de que el balón había salido con anterioridad por la línea de meta. Decisión:",
-        "a": "Anula su decisión técnica de manera que concede un saque de meta, pero no anula su decisión disciplinaria por lo que mantiene la amonestación y la consecuente expulsión del jugador infractor.",
-        "b": "Anula su decisión técnica a instancias de su árbitro asistente de manera que reanudará el juego mediante un balón a tierra, pero mantiene su decisión disciplinaria de amonestar al jugador y, consecuentemente, expulsarle por recibir una doble amonestación.",
-        "c": "Anula su decisión técnica y disciplinaria, por lo que concede un saque de meta y no expulsa al jugador.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Si un jugador que va a ejecutar un penalti lo pasa hacia atrás a un compañero, quien lanza el balón a gol. ¿Qué decisión toma el árbitro?",
-        "a": "No concede el gol y manda repetir el penalti.",
-        "b": "No concede el gol y manda reanudar el juego con un tiro libre indirecto en contra del equipo ejecutor a lanzarse desde donde el compañero entró al área de penalti.",
-        "c": "No concede el gol y manda reanudar el juego con un tiro libre indirecto en contra del equipo ejecutor a lanzarse desde el punto de penalti.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "En un saque de esquina, los adversarios deberán permanecer a un mínimo de 9,15 metros del...",
-        "a": "balón hasta que el balón esté en juego.",
-        "b": "banderín de esquina hasta que el balón esté en juego.",
-        "c": "cuadrante de esquina hasta que el balón esté en juego.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Qué ocurre si un jugador muestra un eslogan, imagen, mensaje o una publicidad, debajo de la camiseta oficial del equipo?",
-        "a": "El árbitro lo reflejará en el informe del partido. Los organizadores de la competición, la federación nacional de fútbol o la FIFA serán los encargados de sancionar al jugador.",
-        "b": "El árbitro 10 reflejará en el informe del partido. Los organizadores de la competición, la federación nacional de fútbol o la FIFA serán los encargados de sancionar al jugador o al equipo.",
-        "c": "El árbitro no debe hacer nada si el jugador no se quita la camiseta para mostrar el lema. El jugador es sancionado según el reglamento de la competición.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Después de que se haya efectuado un saque de meta correctamente, pero antes de que el balón haya salido del área de penalti, un jugador del equipo adversario entra en la misma y recibe una zancadilla por parte de un jugador defensor.",
-        "a": "El árbitro puede amonestar, expulsar o no tomar ninguna medida disciplinaria de acuerdo a la gravedad de la infracción, pero debe ordenar que el saque de meta sea repetido.",
-        "b": "El árbitro puede amonestar, expulsar o no tomar ninguna medida disciplinaria de acuerdo a la gravedad de la infracción, pero debe reanudar el juego concediendo un tiro penal contra el equipo que efectuó el saque.",
-        "c": "El árbitro puede amonestar, expulsar o no tomar ninguna medida disciplinaria de acuerdo a la gravedad de la infracción, pero debe reanudar el juego mediante un balón a tierra.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un tiro libre indirecto se concede al equipo adversario si un jugador comete una de las siguientes infracciones.",
-        "a": "Escupir a un adversario.",
-        "b": "Jugar de forma peligrosa.",
-        "c": "Tocar el balón deliberadamente con las manos, excepto el guardameta en su propia área de penalti.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Cuál de los siguientes requisitos es básico para sancionar una falta?",
-        "a": "Que el balón esté en juego.",
-        "b": "Que se produzca dentro del terreno de juego.",
-        "c": "Ambas son correctas.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Se permite que un jugador lesionado no participe en el lanzamiento de tiros desde el punto de penalti para determinar un ganador?",
-        "a": "Sí, pero sólo puede ser reemplazado si lo autoriza el reglamento de la competición.",
-        "b": "Sí, pero no puede ser reemplazado por ve otro jugador.",
-        "c": "No, todos los jugadores elegibles deben participar en los lanzamientos.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Es posible sancionar una infracción de fuera de juego de un jugador que recibe el balón de un compañero que se lo ha pasado hacia atrás y lo juega en su propia mitad del terreno de juego?",
-        "a": "Sí, el árbitro puede sancionar el fuera de juego, siempre y cuando el jugador que recibe el balón haya partido de una posición de fuera de juego. Por lo que, en este caso, se sancionará la infracción en la propia mitad del terreno de juego.",
-        "b": "Sí, el árbitro puede sancionar el fuera de juego, siempre y cuando el jugador que recibe el balón haya partido de una posición de fuera de juego. Por lo que, en este caso, se sancionará la infracción en el lugar en el que se encontraba el jugador infractor cuando su compañero le pasó el balón, es decir, desde donde partió en la mitad del campo adversario.",
-        "c": "No. En los llamados \"pases atrás\" nunca podrá existir una infracción de fuera de juego. Esto vulneraría tanto el espíritu como la letra de la regla 11.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Un jugador realiza una finta antirreglamentaria en una tanda de tiros desde el punto de penalti...",
-        "a": "Si el balón no entra a gol, el lanzamiento se registrará como fallado. Si entra a gol, se repetirá el lanzamiento. EI ejecutor será amonestado por conducta antideportiva en todos los casos.",
-        "b": "El lanzamiento se registrará como fallado y el ejecutor será amonestado por conducta antideportiva en todos los casos.",
+        "pregunta": "Acción destinada a confundir a un adversario.",
+        "a": "Simulación.",
+        "b": "Finta.",
         "c": "Ninguna es correcta.",
         "correcta": "b"
     },
     {
-        "pregunta": "Un equipo decide jugar el encuentro con pantalones largos. ¿Qué decisión toma el árbitro?",
-        "a": "No lo permite, pues las Reglas de Juego indican que solo se pueden utilizar pantalones cortos en el equipamiento obligatorio.",
-        "b": "Solo lo permite en el caso del guardameta, pues es el único autorizado para usar pantalones largos como parte de su equipamiento obligatorio.",
-        "c": "Lo permite, siempre que lleven pantalones cortos y medias por encima y que los pantalones largos tengan el color predominante de los cortos o el de su parte inferior y todos los jugadores el mismo color.",
+        "pregunta": "Entrada en disputa del balón que pone en peligro la integridad física de un adversario, en la que el infractor se emplea con fuerza excesiva o actúa con brutalidad; sancionable con expulsión (tarjeta roja).",
+        "a": "Conducta violenta.",
+        "b": "Ninguna es completamente correcta.",
+        "c": "Juego brusco y grave.",
         "correcta": "c"
     },
     {
-        "pregunta": "Si debido a una acción fortuita, un jugador pierde el calzado de forma accidental y tras dos minutos, marca un gol estando descalzo. ¿Es válido dicho gol?",
-        "a": "Sí, siempre que no haya existido falta o infracción de las Reglas de Juego por parte del equipo anotador y durante ese tiempo el juego no haya sido interrumpido.",
-        "b": "No, el hecho de marcar un gol no fue inmediato al quedarse descalzo. EI árbitro detiene el juego y el partido se reanuda con un balón a tierra donde se encontraba el balón.",
-        "c": "No, el hecho de marcar un gol no fue inmediato al quedarse descalzo. EI árbitro detiene el juego y el partido se reanuda con un tiro libre indirecto donde se encontraba el balón.",
+        "pregunta": "¿Cuánto puede durar la pausa de refresco?",
+        "a": "No superior a un minuto.",
+        "b": "Lo regula el reglamento de la competición, con lo cual será el tiempo que ellos estimen, indistintamente.",
+        "c": "De 90 segundos a un máximo de tres minutos.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Qué es una salvada?",
+        "a": "Acción realizada por un jugador con el fin de detener un balón dirigido a la portería con cualquier parte del cuerpo.",
+        "b": "Acción realizada por un jugador o portero con el fin de detener un balón dirigido a la portería o muy cerca de ella con cualquier parte del cuerpo, excepto las manos o los brazos.",
+        "c": "Acción realizada por un jugador con el fin de detener, desviar o intentar detener o desviar un balón dirigido a la portería o muy cerca de ella con cualquier parte del cuerpo, excepto con las manos o los brazos, a menos que se trate del guardameta en su propia área penal.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Acción que realiza un jugador para obtener ventaja de forma inmerecida.",
+        "a": "Finta.",
+        "b": "Ambas tratan de obtener ventaja de una forma inmerecida, ya que se trata de una acción voluntaria que produce la impresión incorrecta o falsa de que ha sucedido algo que en realidad no ha sucedido.",
+        "c": "Simulación.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Acción realizada por el jugador ignorando o sin tener en cuenta el riesgo o las consecuencias para sus adversarios.",
+        "a": "Imprudente.",
+        "b": "Temeraria.",
+        "c": "Uso de fuerza excesiva.",
+        "correcta": "b"
+    },
+    {
+        "pregunta": "Minutos añadidos al final de cada uno de los periodos para compensar el tiempo perdido.",
+        "a": "Tiempo adicional.",
+        "b": "Tiempo suplementario.",
+        "c": "Tiempo extra o extra time.",
         "correcta": "a"
     },
     {
-        "pregunta": "Indique cuál de las siguientes es correcta acerca de las porterías:",
-        "a": "La distancia entre los postes de la portería es el triple que la altura entre el suelo y el travesaño.",
-        "b": "No se autoriza a reemplazar un travesaño roto por una cuerda u otro material flexible.",
-        "c": "Ambas son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Qué decisión toma el árbitro si un jugador simula ser objeto de falta, en el terreno de juego, con finalidad de engañarle?",
-        "a": "Sanciona a su equipo con un tiro libre indirecto donde se cometió la infracción.",
-        "b": "Lo amonesta por conducta antideportiva, y sanciona a su equipo con un tiro libre indirecto donde se cometió la infracción.",
-        "c": "Lo amonesta por conducta antideportiva sólo si la simulación se produjo dentro del área de penalti del adversario y reanuda con un tiro libre indirecto donde se cometió la infracción.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Indique la respuesta correcta:",
-        "a": "Las reglas de juego aprobadas por el Internacional Board deberán estipular quién sustituirá a un miembro del equipo arbitral que no pueda comenzar o continuar su labor y todo cambio asociado a ello.",
-        "b": "Con excepción del árbitro asistente de reserva, los miembros del equipo arbitral ayudarán al árbitro en las faltas e infracciones cuando tengan una mejor visión que éste.",
-        "c": "Los miembros del equipo arbitral en el terreno de juego ayudarán al árbitro a inspeccionar el terreno de juego, los balones y el equipamiento de los jugadores (lo que incluye comprobar si se han resuelto posibles problemas detectados) y mantener registros de tiempo, goles, conducta incorrecta, etc.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes afirmaciones es correcta?",
-        "a": "El balón será esférico, circunferencia de 67cm antes del comienzo del partido, peso de 445g y presión equivalente a 0,6 - 1,1 atmósferas.",
-        "b": "El balón será esférico, circunferencia de 69cm, peso de 455g y presión equivalente a 0,6 - 1,1 atmósferas al nivel del mar.",
-        "c": "El balón será esférico, peso 450g al comienzo del partido, y una presión equivalente a 0,6 - 1,1 atmósferas al nivel del mar.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un suplente se incorpora al juego sin permiso del árbitro y su equipo anota un gol después de que haya interferido en un rival. El árbitro se da cuenta del hecho antes que se reanude el juego. Decisión:",
-        "a": "Anula el gol, amonestando por conducta antideportiva y reanudando con un tiro libre directo o penalti desde la posición de la persona no autorizada.",
-        "b": "Anula el gol, amonestando por entrar al terreno de juego sin permiso y reanudando con un tiro libre indirecto desde la posición de la persona no autorizada.",
-        "c": "Anula el gol, amonestando por entrar al terreno de juego sin permiso y reanudando con un tiro libre directo o penalti desde la posición de la persona no autorizada.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "La Regla 11: \"El fuera de juego\", indica que no existirá posición de fuera de juego si el jugador recibe el balón directamente de...",
-        "a": "un saque de banda, meta o esquina.",
-        "b": "un saque de esquina o meta.",
-        "c": "Todas las respuestas son incorrectas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "A los efectos de valorar la infracción de fuera de juego, ¿qué debe tenerse en cuenta en relación a las manos y brazos de los jugadores? Decisión:",
-        "a": "Las manos y los brazos de los jugadores atacantes no serán tenidas en cuenta para determinar un fuera de juego.",
-        "b": "Las manos y los brazos de los defensores, atacantes y ambos guardametas no se tendrán en cuenta para determinar un fuera de juego.",
-        "c": "Las manos de los jugadores atacantes no se tendrán en consideración, puesto que con ellas los jugadores no podrán nunca marcar un gol, pero sí se tendrán en cuenta los brazos.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "En la celebración de un gol, se deberá amonestar a un jugador por:",
-        "a": "1. Trepar a las vallas perimetrales; 2. Hacer gestos provocadores, denigrantes u ofensivos; 3. Cubrirse la cabeza o la cara con una máscara o artículos similares; 4. Quitarse la camiseta o cubrirse la cabeza con ella mostrando un eslogan, mensaje o imagen de carácter político, religioso, personal o publicitario distinto al logotipo del fabricante.",
-        "b": "1. Trepar las vallas perimetrales y/o acercarse a los espectadores de una manera que suscite problemas de seguridad; 2. Gesticular o actuar de forma provocadora, irrisoria o exaltada; 3. Cubrirse la cabeza o la cara con una máscara o artículos similares; 4. Quitarse la camiseta o cubrirse la cabeza con ella.",
-        "c": "1. Trepar a las vallas perimetrales; 2. Hacer gestos provocadores, denigrantes u ofensivos; 3. Cubrirse la cabeza o la cara con una máscara o artículos similares; IV. Quitarse la camiseta o cubrirse la cabeza con ella.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "El árbitro efectúa un balón a tierra el cual es jugado por un jugador que chuta y marca gol, pero antes de entrar el balón en la portería, con el portero ya batido, un balón adicional que se lanzó desde la grada impacta con el balón original, pero no impide que entre a gol. Decisión:",
-        "a": "El árbitro reanudará el juego con un saque de meta o de esquina.",
-        "b": "El árbitro deberá anular el gol. EI juego será reanudado por medio de un nuevo balón a tierra.",
-        "c": "El árbitro dará el gol como válido puesto que el balón principal ha entrado en la portería y la interferencia del balón adicional no impidió que un jugador del equipo defensor jugara el balón, salvo que el balón entrase en la mera del equipo adversario.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "El balón explota tras recorrer 20 m. después de un saque de meta correcto. ¿Qué decisión toma el árbitro?",
-        "a": "Da un balón a tierra con otro balón que cumpla con las especificaciones de la Regla 2.",
-        "b": "Manda repetir el saque de meta con otro balón que cumpla con las especificaciones de la Regla 2.",
-        "c": "Ambas respuestas pueden ser correctas.",
+        "pregunta": "La ventaja es:",
+        "a": "Una concesión por la cual el árbitro permite que el juego continúe tras cometerse una infracción o un equipo efectúe una reanudación incorrecta y el balón está en juego, en el caso de que beneficie al equipo adversario.",
+        "b": "Concesión por la cual el árbitro permite que el juego continúe tras cometerse una infracción de carácter técnico o físico, en caso de que beneficie al equipo que sufre dicha infracción.",
+        "c": "Ventaja. Continuidad de juego que se produce cuando el árbitro percibe que un jugador ha recibido una infracción. No invalida la posterior amonestación.",
         "correcta": "a"
     },
     {
-        "pregunta": "Durante el desarrollo del juego, otro balón cae en el campo. ¿Debe el árbitro detener el juego?",
-        "a": "No, lo detiene sólo si el segundo balón interfiere en el juego o concede gol en caso de que balón del partido vaya a entrar en la portería y la interferencia no impida que un defensor juegue el balón.",
-        "b": "No, lo detiene sólo si el segundo balón interfiere en el juego.",
-        "c": "No, lo detiene sólo si el segundo balón interfiere en el juego o concede gol en caso de que balón del partido vaya a entrar en la portería y la interferencia no impida que un defensor juegue el balón, a menos que la interferencia fuera causada por un jugador del equipo atacante.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Según el IFAB, ¿cuál es el número mínimo de jugadores en un terreno de juego para no suspender un encuentro?",
-        "a": "14 jugadores.",
-        "b": "7 jugadores.",
-        "c": "6 jugadores.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Se prolonga un partido para que pueda ejecutarse un penalti. ¿Puede el guardameta ser sustituido antes de ejecutarse el penalti? Seleccione una:",
-        "a": "Sí, pero puede ser sustituido únicamente por otro jugador que estuviese en el terreno de juego.",
-        "b": "Sí, puede ser sustituido por un jugador que esté en el terreno de juego o por un sustituto, siempre que no se haya agotado el número máximo permitido de sustituciones.",
-        "c": "Sí, pero sólo puede ser sustituido por el guardameta suplente.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿La posición de fuera de juego es una infracción sancionable?",
-        "a": "Sí, con un tiro libre indirecto a favor del equipo adversario.",
-        "b": "No, el árbitro deberá permitir que el juego continúe.",
-        "c": "Sí, con un tiro libre directo o tiro penal a favor del equipo adversario.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un jugador sustituto del equipo A que está realizando ejercicios de calentamiento junto a su meta, cuando ve que su equipo está en peligro de recibir un gol, entra al terreno de juego y golpea el balón con el pie para evitar que entre en su meta. No consigue su objetivo y el balón entra a gol. Decisión:",
-        "a": "En esta circunstancia, se deberá aplicar la ventaja, por lo que el gol es válido aun cuando hubo interferencia física del jugador sustituto con el balón y éste deberá ser amonestado por ser culpable de conducta antideportiva de entrar al terreno de juego sin autorización del árbitro. EI jugador sustituto deberá ser alejado del terreno de juego y sus alrededores.",
-        "b": "Anula el gol y expulsa al jugador sustituto por intentar evitar o malograr un gol sin conseguirlo. Deberá reanudarse el juego con un tiro libre indirecto en el lugar donde el jugador sustituto golpeó el balón con el pie. El jugador sustituto deberá ser alejado del terreno de juego y sus alrededores.",
-        "c": "En esta circunstancia, se deberá aplicar la ventaja, por 10 que el gol es válido aun cuando hubo interferencia física del jugador sustituto con el balón y éste deberá ser amonestado por entrar al terreno de juego sin autorización del árbitro. El jugador sustituto deberá ser alejado del terreno de juego y sus alrededores.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Conforme a la Regla 6, \"reemplazar a un árbitro asistente o cuarto árbitro\" es responsabilidad",
-        "a": "El árbitro asistente de reserva.",
-        "b": "El árbitro asistente adicional.",
-        "c": "Quien determine el reglamento de la competición.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Un árbitro asistente señala que el balón ha salido por la línea de banda. El árbitro no lo ve y el juego continúa, Un jugador atacante continúa jugando el balón y lo pasa a un compañero que consigue gol. El árbitro ve entonces la señal. ¿Qué decisión toma el árbitro?",
-        "a": "El juego 10 reanuda con un balón a tierra sobre la línea del área de meta, pues esta circunstancia no viene especificada en las Reglas de Juego.",
-        "b": " Concede el gol, pues él no observó la señal cuando el balón salió fuera de juego y ya había concedido el gol.",
-        "c": " No concede el gol y manda reanudar el juego con un saque de banda, pues el balón dejó de estar en juego cuando salió por la línea de banda.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Respecto a \"Otros partidos\", en todos los demás partidos se podrán nombrar un número mayor de sustitutos siempre que...",
-        "a": "Los equipos lleguen a un acuerdo sobre el número máximo.",
-        "b": "Se haya informado al árbitro antes del comienzo del partido.",
-        "c": "Ambas son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Las Reglas de Juego hacen alusión a varios procedimientos aprobados para poder determinar un vencedor en caso de empate en un partido o eliminatoria...",
-        "a": "en concreto, a 3 procedimientos combinables entre sí.",
-        "b": "en concreto, a 3 procedimientos con un orden predeterminado entre sí.",
-        "c": "en concreto, a 3 procedimientos no combinables entre sí.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Qué denominación tiene que tener un balón para partidos de competiciones de la FIFA?",
-        "a": "Board Approved.",
-        "b": "FIFA QUALITY.",
-        "c": "FIFA Inspected.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un jugador ejecuta un saque de banda y lanza el balón directamente a su guardameta, quien toca el balón con la mano para evitar que entre en la meta, no llegando a conseguir su objetivo. El árbitro...",
-        "a": "no concede el gol y da un balón a tierra.",
-        "b": "no valida el gol y concede un tiro libre indirecto a favor del equipo atacante.",
-        "c": "aplica la ventaja y concede el gol.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Durante la celebración de un partido y estando el balón en juego, un jugador que requiere el permiso del árbitro para poder regresar al terreno de juego (tras haber salido para poner en orden su equipamiento) vuelve a entrar sin el. permiso del árbitro y cuando está próximo a él le empuja en señal de protesta porque no le permitía su reingreso al campo. Decisión:",
-        "a": "El árbitro dejará que el juego continúe si el jugador no interfirió en el juego o si cabe aplicar la ventaja y, una vez el juego esté detenido, deberá expulsar al jugador por agredir al árbitro. El juego se reanudará conforme a las reglas del juego.",
-        "b": "El árbitro deberá detener el juego, si no pudiera aplicar la ventaja, debiendo expulsar al jugador, por recibir una doble amonestación o por la gravedad del incidente y deberá reanudar el juego mediante un tiro libre directo (en aplicación de la regla 3) a favor del equipo adversario en el lugar donde se produjo la incorrección o tiro penal si tuvo lugar en el área penal del infractor, conforme a lo estipulado en la regla 13.",
-        "c": "El árbitro deberá detener el juego, debiendo amonestar al jugador por ser culpable de conducta antideportiva y reanudar el juego mediante un tiro libre indirecto a favor del equipo adversario en el lugar donde se produjo la incorrección, de acuerdo a lo previsto en la regla 13.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un jugador, dentro de su propia área penal, comete un penalti que interfiere en o detiene un ataque prometedor, cuya infracción constituía una tentativa de jugar el balón. Decisión:",
-        "a": "El árbitro deberá conceder un tiro penal a favor del equipo adversario y no tomará ninguna medida disciplinaria contra el jugador infractor.",
-        "b": "El árbitro deberá conceder un tiro penal y deberá amonestar al jugador infractor al cometerse la infracción en una situación de ataque prometedor.",
-        "c": "El árbitro deberá conceder un tiro penal y deberá expulsar al jugador infractor al cometerse la infracción en una situación de ataque prometedor.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Se permite publicidad en las porterías?",
-        "a": "Sí, pero únicamente antes del comienzo del partido y durante el descanso.",
-        "b": "Sí, si la publicidad está homologada por el reglamento de la competición y no estorba al guardameta.",
-        "c": "No.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Hay infracción de fuera de juego si un jugador en posición de fuera de juego recibe el balón directamente de:",
-        "a": "un saque de meta, banda o esquina.",
-        "b": "un tiro libre.",
-        "c": "un saque de salida.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un sustituto puede entrar en el terreno de juego…",
-        "a": "Por cualquier lugar.",
-        "b": "Por la línea de banda.",
-        "c": "Por la línea media y durante una interrupción.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un jugador es zancadilleado, pero consigue pasar el balón a un compañero que está en posición de fuera de juego. ¿Debe aplicar el árbitro la ventaja?",
-        "a": "No, debe sancionar la infracción que se cometió con anterioridad al pase.",
-        "b": "Sí, aplica la ventaja y, una vez termine la jugada, amonesta al jugador infractor por conducta antideportiva.",
-        "c": "Sí.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Selecciona la opción incorrecta",
-        "a": "Si el balón se encontraba en el área penal cuando el juego fue interrumpido, el balón a tierra se le concederá al guardameta.",
-        "b": "Si el balón se encontraba en el área penal cuando el juego fue interrumpido, el balón a tierra se ejecutará dentro de dicha área penal.",
-        "c": "Si el balón golpea en el árbitro, se concederá siempre un balón a tierra, favorable al último equipo que tocó el balón.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Si durante la ejecución correcta de un saque de esquina el jugador patea intencionadamente el balón contra un adversario de manera no imprudente, ni temeraria, ni con el uso de fuerza excesiva con la intención de jugarlo por segunda vez. El árbitro...",
-        "a": "detiene el juego y ordena repetir el saque de esquina.",
-        "b": "deja que el juego continúe.",
-        "c": "detiene el juego y amonesta o expulsa al ejecutor.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un balón que se ha dejado caer a tierra es pateado por un jugador y entra directamente en una meta sin que se produzca falta ni infracción de las Reglas de Juego del equipo anotador. ¿Qué decisión debe tomar el árbitro?",
-        "a": "Se repetirá el balón a tierra.",
-        "b": "Se concederá un saque de meta o esquina.",
-        "c": "Se concederá un saque de esquina.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Se les permite a los jugadores llevar accesorios de joyería durante un partido?",
-        "a": "Sí.",
-        "b": "No, ni de bisutería,",
-        "c": "Sí, si se cubre con cinta adhesiva y no suponen un peligro para el resto de jugadores.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Mientras se está disputando un partido, un jugador suplente entra al terreno de juego sin interferir en el mismo, siendo golpeado de forma violenta por el guardameta titular del equipo adversario dentro del área penal de éste último. Decisión:",
-        "a": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de conducta violenta, amonestando al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego mediante un tiro libre directo a favor del guardameta que se ejecutará conforme a lo estipulado en la regla 13.",
-        "b": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de juego brusco grave, amonestado al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego con un tiro penal a favor del equipo del jugador suplente.",
-        "c": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de conducta violenta, amonestando al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego con un tiro penal a favor del equipo del jugador suplente.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Para sortear a un adversario, un atacante sale voluntariamente del terreno de juego, y al pasar junto al banquillo contrario, insulta al médico, el árbitro...",
-        "a": "Lo expulsa y reanuda con un balón a tierra.",
-        "b": "Lo expulsa y reanuda con un tiro libre indirecto donde se hallaba el balón.",
-        "c": "Lo expulsa y reanuda con un tiro libre indirecto desde la línea de demarcación más cercana.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Puede existir infracción de fuera de juego a la hora de reanudar el juego mediante un balón a tierra?",
-        "a": "No, porque el balón viene del árbitro.",
-        "b": "Sí, siempre que el atacante esté en posición de fuera de juego.",
-        "c": "No, porque el atacante no puede estar en posición de fuera de juego.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Un jugador sustituto está en el terreno de juego, sin intervenir, cuando el adversario marca un gol, el árbitro...",
-        "a": "Concede el gol y amonesta al sustituto por entrar al terreno de juego sin permiso.",
-        "b": "Concede el gol y no toma medida disciplinaria contra el sustituto porque aplicó la ventaja.",
-        "c": "Concede el gol y amonesta al sustituto por conducta antideportiva.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Es obligatorio que los árbitros asistentes lleven los banderines desplegados durante el partido y de cara al terreno de juego?",
-        "a": "Sí, excepto en la posición de espera en la línea media.",
-        "b": "No.",
-        "c": "Sí.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Cometerá infracción por tocar el balón con la mano el jugador que:",
-        "a": "Marque un gol en la portería adversaría directamente con la mano o el brazo - incluso si la acción se produce de forma accidental -, incluido el guardameta.",
-        "b": "Inmediatamente después de que el balón Le toque a él o a un compañero de equipo en la mano o el brazo, incluso de manera accidental, genere una ocasión de gol",
-        "c": "Ambas son infracciones sancionables por jugar el balón con la mano.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Según las Reglas de Juego, se permite la \"tijera o chilena\" siempre que...",
-        "a": "No sea peligrosa para cualquier persona.",
-        "b": "No sea peligrosa para un adversario.",
-        "c": "No sea peligrosa para el propio jugador.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Según el procedimiento de la Regla 13, ¿cuál de las siguientes no es una excepción a la norma general de reanudación del juego?",
-        "a": "En la línea de demarcación más cercana.",
-        "b": "Donde se comete la infracción.",
-        "c": "Donde se encontraba el balón.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿La posición de fuera de juego es una infracción sancionable?",
-        "a": "Sí, con un tiro libre directo o tiro penal a favor del equipo adversario,",
-        "b": "Sí, con un tiro libre indirecto a favor del equipo adversario.",
-        "c": "No, el árbitro deberá permitir que el juego continúe.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Quién determina eI número de personas autorizadas a estar en el área técnica?",
-        "a": "El organizador de la competición.",
-        "b": "El reglamento de la competición.",
-        "c": "Las federaciones nacionales de fútbol.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Tras la consecución de un gol, el árbitro observa que el árbitro asistente tiene el banderín levantado. Éste indica al árbitro que unos segundos antes de la consecución del gol, el guardameta del equipo atacante golpeó a un adversario con uso de fuerza excesiva en el interior de su propia área penalti. Decisión:",
-        "a": "Anula el gol, expulsa al guardameta y concede un tiro libre directo donde se cometió la infracción.",
-        "b": "Anula el gol, expulsa al guardameta y concede un tiro penalti a favor del equipo contrario.",
-        "c": "Anula el gol, expulsa al guardameta y concede un tiro libre indirecto donde se cometió la infracción.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Todas las infracciones relacionadas con el lanzamiento de objetos, incluso el balón, son sancionadas disciplinariamente con...",
-        "a": "Expulsión, amonestación o ninguna medida disciplinaria.",
-        "b": "Expulsión o amonestación.",
-        "c": "Expulsión.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "La aplicación de la ventaja supone que...",
-        "a": "el juego continúe si el equipo contra el cual se ha cometido una infracción sigue en posesión del balón.",
-        "b": "el juego continúe si el equipo contra el V cual se ha cometido una infracción se beneficia de dicha ventaja.",
-        "c": "el jugador sobre el que se comete la infracción se beneficie de la acción.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Mientras se está disputando un partido, un jugador suplente entra al terreno de juego sin interferir en el mismo, siendo golpeado de forma violenta por el guardameta titular del equipo adversario dentro del área penal de éste último. Decisión:",
-        "a": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de conducta violenta, amonestando al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego mediante un tiro libre directo a favor del guardameta que se ejecutará conforme a 10 estipulado en la regla 13.",
-        "b": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de juego brusco grave, amonestado al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego con un tiro penal a favor del equipo del jugador suplente.",
-        "c": "El árbitro interrumpirá el juego, deberá expulsar al guardameta por ser culpable de conducta violentar amonestando al jugador suplente por entrar al terreno de juego sin la autorización del árbitro y deberá reanudar el juego con un tiro penal a favor del equipo del jugador suplente.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Con el balón en juego, un jugador sustituto lanza una bota desde fuera del terreno de juego hacia dentro del mismo, impactando en un jugador adversario. ¿Qué decisión toma el árbitro?",
-        "a": "Lo expulsa por conducta violenta y reanuda el juego con un tiro libre indirecto donde impactó.",
-        "b": "Lo expulsa por conducta violenta y reanuda con un balón a tierra.",
-        "c": "Lo expulsa por conducta violenta reanuda el juego con un tiro libre directo o penalti.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "De las siguientes infracciones, ¿cuál debe cometerse de forma imprudente, temeraria o con fuerza excesiva para ser sancionadas con un tiro libre directo?",
-        "a": "Obstaculizar a un adversario con contacto físico.",
-        "b": "Hacer una entrada a un adversario o disputarle el balón.",
-        "c": "A y B son correctas.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "No existirá infracción de fuera de juego si el jugador recibe el balón directamente de...",
-        "a": "un saque de banda o esquina.",
-        "b": "un saque de banda, meta o esquina.",
-        "c": "un saque de esquina o meta.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "La distancia entre el límite frontal del área técnica y la línea de banda más lejana en un campo de medidas internacionales puede ser:",
-        "a": "64 metros.",
-        "b": "78 metros.",
-        "c": "76 metros.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un atacante se sitúa en el interior de la meta adversaria y al mismo tiempo, un compañero suyo anota un gol. ¿Qué medidas toma el árbitro?",
-        "a": "Anula el gol si la acción del jugador distrae al adversario y 10 manda reanudar con un tiro libre indirecto a favor del equipo adversario y 10 amonesta por conducta antideportiva. También puede ser sancionado por fuera de juego o si viola la Regla 12.",
-        "b": "Anula el gol si la acción del jugador distrae al adversario, lo amonesta por salir del terreno de juego sin su permiso y 10 manda reanudar con un tiro libre indirecto a favor del equipo adversario desde el lugar donde estaba el balón cuando el juego fue detenido. También puede ser sancionado por fuera de juego o si viola la Regla 12.",
-        "c": "Anula el gol si la acción del jugador distrae al adversario, lo amonesta por salir del terreno de juego sin su permiso y reanuda el juego con un balón a tierra desde el lugar donde estaba el balón cuando el juego fue detenido. También puede ser sancionado por fuera de juego o si viola la Regla 12.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Tiene derecho el capitán de un equipo a protestar una decisión del árbitro?",
-        "a": "No, pero los oficiales tienen autoridad para preguntarle al árbitro sobre las decisiones que tome durante el partido.",
-        "b": "No, pero el capitán tiene autoridad para preguntarle al árbitro sobre las decisiones que tome durante el partido.",
-        "c": "No, ni el capitán ni ningún otro jugador tienen derecho a protestar una decisión del árbitro.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿A qué distancia deberán situarse los jugadores distintos al que se le concederá el balón en un balón a tierra?",
-        "a": "Los jugadores del equipo del ejecutor se situarán a un mínimo de 4 metros del lugar donde se vaya a reanudar el juego",
-        "b": "Los jugadores de ambos equipos se situarán a un mínimo de 4 metros del lugar donde se vaya a reanudar el juego",
-        "c": "Los jugadores del equipo adversario se X situarán a un mínimo de 4 metros del lugar donde se vaya a reanudar el juego",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Se ha ejecutado un saque de esquina correctamente y el balón es jugado por un agente externo en la línea del área de meta más próxima, cuando iba a entrar a gol, sin que haya sido jugado o tocado previamente por ningún otro jugador. El árbitro...",
-        "a": "da un balón a tierra, a ejecutarse desde la línea del área de meta paralela a la línea de meta, en el punto más cercano donde estaba el balón cuando el juego fue detenido.",
-        "b": "manda repetir el saque de esquina.",
-        "c": "deja seguir y si el balón entra en dicha meta, concede el gol, si la interferencia no impide que un jugador del equipo defensor juegue el balón; en caso contrario, reanuda con balón a tierra.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Si dos equipos coinciden en los colores de las camisetas en un partido oficial, ¿quién debe cambiar? ¿Y si es un partido amistoso o en terreno neutral?",
-        "a": "Debe cambiar el equipo visitante.",
-        "b": "El que determine el reglamento de la competición.",
-        "c": "El equipo visitante, y si es en campo neutral el equipo de más moderna afiliación.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Puede producirse una expulsión por un acto de juego peligroso?",
-        "a": "No.",
-        "b": "Sí.",
-        "c": "No, salvo que implique obvio riesgo de lesión.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un jugador, que está en posición de fuera de juego, recibe el balón de un compañero que interceptó un pase de un oponente. ¿Qué decisión toma el árbitro?",
-        "a": "Deja que el juego continúe, porque el defensor no toca voluntariamente el balón.",
-        "b": "Concede un tiro libre indirecto por ve fuera de juego.",
-        "c": "Deja que el juego continúe.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Qué condición es necesaria para que un jugador sea sancionado por juego peligroso?",
-        "a": "Que al intentar jugar el balón, suponga un peligro de lesión para el adversario (incluido al propio jugador).",
-        "b": "Que al intentar jugar el balón, suponga un peligro de lesión para el adversario (excluyendo al propio jugador).",
-        "c": "Que al intentar jugar el balón, suponga un peligro de lesión para alguna persona (incluido al propio jugador).",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Cuándo tomará el árbitro la decisión de alterar la duración del primer y segundo período?",
-        "a": "Antes del inicio del partido y sólo si el Reglamento de la Competición lo permite.",
-        "b": "Cuando haya un acuerdo entre el árbitro y los dos equipos antes del comienzo del encuentro.",
-        "c": "A y B son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Cuándo comienza un partido de fútbol?",
-        "a": "Cuando el árbitro da su señal y el saque inicial se ejecuta correctamente.",
-        "b": "Cuando el árbitro hace sonar su silbato.",
-        "c": "Cuando el saque inicial se ejecuta correctamente.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Quién hace el saque inicial en el primer tiempo del tiempo suplementario?",
-        "a": "El equipo que no gane el sorteo.",
-        "b": "Lo decide el equipo que gane el sorteo.",
-        "c": "El equipo que gane el sorteo.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Dónde debe ejecutarse un tiro libre concedido al equipo defensor dentro de su propia área de meta?",
-        "a": "En la línea del área de meta, paralela a la línea de meta, en el punto más cercano al lugar donde ocurrió la infracción.",
-        "b": "En cualquier parte de dicha área de penalti.",
-        "c": "Desde cualquier lugar de dicha área de meta.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un jugador defensor abandona el terreno de juego de forma deliberada, por la línea de meta, para dejar al atacante en posición de fuera de juego. Decisión:",
-        "a": "El árbitro permitirá que el juego continúe, considerando, a los efectos de determinar el fuera de juego, que el jugador defensor se encuentra sobre la línea de meta hasta la siguiente interrupción del juego o hasta que el equipo defensor haya jugado el balón hacia la línea media y se encuentre fuera de su área de penalti. El jugador defensor será amonestado cuando el balón deje de estar en juego por ser culpable de conducta antideportiva.",
-        "b": "El árbitro permitirá que el juego continúe, considerando, a los efectos de determinar el fuera de juego, que el jugador defensor se encuentra sobre la línea de meta hasta la siguiente interrupción del juego y amonestará al jugador infractor una vez el balón deje de estar en juego por ser culpable de conducta antideportiva.",
-        "c": "El árbitro detendrá el juego, amonestará al infractor por ser culpable de conducta antideportiva y reanudará el juego con un tiro libre indirecto en el lugar donde se encontraba el balón en el momento de interrumpir el juego.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Durante el partido, y estando el balón en juego, el balón se desinfla en el área de meta. ¿Qué decisión toma el árbitro?",
-        "a": "Detiene el partido y 10 reanuda por medio de un balón a tierra a ejecutarse en el área de penalti.",
-        "b": "Detiene el juego y lo reanuda con un balón de reserva a tierra a ejecutarse desde la parte de la línea del área de meta paralela a la línea de meta, en el lugar más cercano donde se encontraba el balón cuando se detuvo el juego.",
-        "c": "Ninguna respuesta es correcta.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Se concede un tiro libre indirecto fuera del área de penalti del equipo defensor. EI árbitro no levanta el brazo y el balón es pateado directamente a gol. ¿Qué decisión toma el árbitro?",
-        "a": "Ordena repetir de nuevo el tiro libre indirecto.",
-        "b": "Concede un saque de meta a favor del equipo defensor.",
-        "c": "Concede el gol.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Si un balón explota o se deteriora cuando no está en juego, ¿cómo se reanuda el partido?",
-        "a": "El partido se reanuda conforme a la decisión tomada anteriormente.",
-        "b": "El partido se reanuda con un balón a tierra a ejecutarse en el lugar por donde explotó o se dañó el balón.",
-        "c": "El partido se reanuda con un balón a tierra o un penalti.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "El anuncio de los minutos a añadir, ¿expresa el tiempo exacto que queda de partido?",
-        "a": "No, simplemente indica la cantidad mínima de tiempo que eI árbitro va a añadir al final del período.",
-        "b": "Sí, el final del partido debe producirse tan pronto como dicho tiempo haya transcurrido.",
-        "c": "Sí, una vez indicado el mismo, no se puede modificar.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Tras haberse puesto eI balón en juego mediante un balón a tierra, ¿qué condiciones se deben dar para que se pueda conceder un gol como válido?",
-        "a": "Que el balón, antes de entrar en la meta, sea jugado previamente por dos jugadores.",
-        "b": "Que al balón, antes de entrar en la meta, sea jugado por un jugador, pero con al menos dos toques de balón.",
-        "c": "Que al balón, antes de entrar en la meta, sea jugado previamente por dos jugadores del mismo equipo.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Si el árbitro hace sonar su silbato por error y se detiene el juego, este deberá reanudarse:",
-        "a": "Con tiro libre indirecto a favor del equipo que controlaba el balón.",
-        "b": "Con un balón a tierra.",
-        "c": "Con tiro libre directo a favor del equipo que controlaba el balón.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "El balón traspasa en su totalidad la línea de meta por el exterior de los postes, bien por el suelo o bien por el aire, sin haberse cometido una infracción anterior. ¿Cómo se puede reanudar el juego?",
-        "a": "Con un saque de meta o con un saque de esquina.",
-        "b": "Con un saque de meta, con un saque de esquina o con un saque inicial.",
-        "c": "Ninguna respuesta es completamente correcta.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "En relación al posicionamiento y desplazamiento del árbitro durante el transcurso del partido...",
-        "a": "la mejor posición es aquella que permite correr a la misma altura que el balón y el penúltimo defensor.",
-        "b": "la mejor posición es aquella que permita al árbitro tomar la decisión correcta.",
-        "c": "la mejor posición es aquella que sigue una diagonal de área a área.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Se ha ejecutado un saque de esquina correctamente y el balón es jugado por un agente externo en la línea del área de meta más próxima, cuando iba a entrar a gol, sin que haya sido jugado o tocado previamente por ningún otro jugador. El árbitro...",
-        "a": "deja seguir y si el balón entra en dicha meta, concede el gol, si la interferencia no impide que un jugador del equipo defensor juegue el balón; en caso contrario, reanuda con balón a tierra.",
-        "b": "manda repetir el saque de esquina.",
-        "c": "da un balón a tierra, a ejecutarse desde la línea del área de meta paralela a la línea de meta, en el punto más cercano donde estaba el balón cuando el juego fue detenido.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Un jugador que ha ejecutado un saque de meta correctamente, juega el balón con la mano de forma deliberada fuera de su área de penalti antes de que lo haya tocado otro jugador. ¿Qué decisión toma el árbitro?",
-        "a": " Concede un tiro libre directo a favor del equipo adversario y, amonesta, expulsa o no toma medida disciplinaria alguna, en función de la infracción cometida.",
-        "b": "Concede un tiro libre indirecto a favor del equipo adversario y, amonesta, expulsa o no toma medida disciplinaria alguna, en función de la infracción cometida.",
-        "c": "Ordena la repetición del saque de meta y toma la medida disciplinaria adecuada.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Cuándo se considera que el balón está en juego en un saque de banda, meta o esquina?",
-        "a": "Cuando el balón es pateado y se mueve con claridad, excepto en un saque que banda, que estará en juego tan pronto como entre en el terreno de juego.",
-        "b": "Cuando el balón se mueve con claridad excepto en el saque de meta, que deberá abandonar el área de penalti.",
+        "pregunta": "¿En cuál de las siguientes situaciones deberá suspender el árbitro el partido?",
+        "a": "Falta uno o varios banderines de esquina al comienzo del encuentro.",
+        "b": "Los postes o el travesaño de la portería no son blancos y no hay forma de solucionarlo.",
         "c": "Ninguna es correcta.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Cuál es la mejor posición para el árbitro durante el partido?",
+        "a": "La que permita que el juego se desarrolle entre la posición del árbitro y la del árbitro asistente.",
+        "b": "Posicionarse lateralmente y la que ayude al árbitro a mantener su campo visual tanto del juego como del árbitro asistente. También llamada diagonal antigua.",
+        "c": "La mejor posición es aquella que permita al árbitro tomar la decisión correcta.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "El árbitro asistente siempre deberá situarse de cara al terreno de juego, incluso mientras corra.",
+        "a": "Verdadero.",
+        "b": "Mientras corra no es necesario que esté situado de cara al terreno de juego.",
+        "c": "El árbitro asistente debería situarse de cara al terreno de juego, excepto en transiciones laterales para distancias cortas y cuando realice los cambios en la línea del medio campo.",
         "correcta": "a"
     },
     {
-        "pregunta": "El punto de penalti:",
-        "a": "Mide 18 cm de diámetro y se encuentra a 11 m de la línea de meta.",
-        "b": "Mide 20 cm de diámetro y se encuentra a 9,15 m del semicírculo de penalti.",
-        "c": "Ninguna es completamente correcta.",
+        "pregunta": "Si se ha marcado gol, pero el balón parece hallarse aún en juego:",
+        "a": "El árbitro asistente deberá establecer contacto visual. Entonces, deberá correr rápidamente 25 o 30 metros a lo largo de la línea de banda en dirección a la línea central, sin levantar el banderín.",
+        "b": "El árbitro asistente deberá primero levantar el banderín para atraer la atención del árbitro y luego continuará con el procedimiento normal de correr rápidamente 45 o 50 metros a lo largo de la línea de banda en dirección hacia la línea del medio campo.",
+        "c": "El árbitro asistente deberá primeramente levantar el banderín para atraer la atención del árbitro y luego continuará con el procedimiento normal de correr rápidamente 25 o 30 metros a lo largo de la línea de banda en dirección hacia la línea del medio campo.",
         "correcta": "c"
     },
     {
-        "pregunta": "EI balón golpea al árbitro en la cara y queda incapacitado temporalmente, momento en el cual se marca un gol. ¿Puede concederse dicho gol?",
-        "a": "No, ya que no vio cuando se anotó.",
-        "b": "Sí.",
-        "c": "Sí, previa consulta con el resto de miembros del equipo arbitral.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Se puede situar un contrario al ejecutor de un saque de banda enfrente de este?",
-        "a": "Sí, si está en el terreno de juego.",
-        "b": "Sí, si no se mueve y está en el terreno de juego.",
-        "c": "Sí, si no está a menos de 2 m de la línea de banda.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿En cuál de estas situaciones no se necesita que el juego esté detenido para que un jugador pueda reincorporarse al juego?",
-        "a": "Si el árbitro requiere al jugador que abandone el terreno de juego para poner en orden su equipamiento.",
-        "b": "Si el jugador ha tenido que abandonar el terreno de juego por una herida sangrante.",
-        "c": "Todas las respuestas son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Indique la afirmación incorrecta:",
-        "a": "Si un jugador muestra desaprobación será sancionado con tiro libre indirecto, siempre que el balón esté en juego.",
-        "b": "Si un jugador utiliza lenguaje ofensivo, insultante o humillante, será sancionado con tiro libre indirecto, siempre que el balón esté en juego.",
-        "c": "Si un jugador utiliza gestos u otras infracciones verbales, incluyendo escupir, sancionado con tiro libre indirecto, siempre que el balón esté en juego.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Conforme a lo previsto en la regla 5, el equipamiento obligatorio del árbitro consta de los siguientes elementos:",
-        "a": "Silbato, cronómetro, tarjetas amarilla y roja y cuaderno de notas (u otro medio para anotar).",
-        "b": "Silbato, cronómetro, tarjetas amarilla y roja y aerosol evanescente.",
-        "c": "Silbato, cronómetro, tarjetas amarilla y roja, aerosol evanescente y cuaderno de notas (u otro medio para anotar).",
+        "pregunta": "El árbitro asistente se colocará en la ejecución de un penal:",
+        "a": "En la intersección entre la línea de meta y el área penal.",
+        "b": "En la intersección entre la línea de meta y el área de meta.",
+        "c": "A la altura del penúltimo jugador para controlar las situaciones de fuera de juego.",
         "correcta": "a"
     },
     {
-        "pregunta": "Un defensor y un atacante salen accidentalmente del terreno de juego, ambos se quedan momentáneamente fuera. EI árbitro...",
-        "a": "detiene el juego y amonesta a ambos.",
-        "b": "detiene el juego y reanuda con un balón a tierra.",
-        "c": "deja que el juego continúe.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Si un jugador hace una entrada a un contrario para ganar la posesión del balón, utilizando una fuerza excesiva, el árbitro...",
-        "a": "Le expulsa y sanciona a su equipo con un tiro libre indirecto.",
-        "b": "Le expulsa y sanciona a su equipo con •8 un tiro libre directo o penalti.",
-        "c": "Le amonesta y sanciona a su equipo con un tiro libre directo o penalti.",
+        "pregunta": "En caso de tener una confrontación entre varios jugadores:",
+        "a": "El árbitro asistente más cercano deberá observar la situación y tomar nota de cuanto suceda.",
+        "b": "El árbitro asistente más cercano podrá entrar en el terreno de juego para asistir al árbitro principal.",
+        "c": "El árbitro asistente deberá permanecer siempre cerca de las áreas técnicas para controlar dicha zona.",
         "correcta": "b"
     },
     {
-        "pregunta": "EI equipo atacante está jugando con 7 jugadores. Un jugador atacante se cae al suelo sujetando su rodilla. Su lesión no se considera grave. ¿Qué decisión toma el árbitro?",
-        "a": "Deja que eI juego continúe y, una vez interrumpido, comprobará si dicho jugador puede recuperarse o es sustituido. En el caso de no poder continuar con 7 jugadores, suspenderá definitivamente el partido.",
-        "b": "Detiene juego, espera h asta que el jugador se recupere o sea sustituido y, en el caso de no poder continuar con 7 jugadores, suspende definitivamente el partido.",
-        "c": "Detiene el juego y permite que el jugador sea atendido. Si no se puede recuperar suspenderá definitivamente el partido.",
+        "pregunta": "Si el árbitro asistente señala una infracción merecedora de expulsión y la señal no se ve inmediatamente:",
+        "a": "Si se detuvo el juego, podrá cambiarse el tipo de reanudación conforme a las Reglas de Juego.",
+        "b": "Si el juego se ha reanudado, el árbitro podrá aún adoptar medidas disciplinarias, pero no sancionará la infracción con tiro libre o penal.",
+        "c": "Ambas pueden ser correctas.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿En qué situaciones podrá el árbitro aplicar ventaja?",
+        "a": "Una reanudación incorrecta y una infracción por parte de un adversario cuando esta continúe y beneficie al equipo que sufre la infracción.",
+        "b": "En el fuera de juego.",
+        "c": "Ambas pueden ser correctas.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Qué situación no ha de tener en cuenta el árbitro a la hora de aplicar ventaja?",
+        "a": "El ambiente del partido.",
+        "b": "La gravedad de la infracción.",
+        "c": "El resultado del partido.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Qué apartado es susceptible de ser modificado en el fútbol juvenil, de veteranos, de personas con discapacidad y fútbol base?",
+        "a": "Tamaño, peso y material del balón.",
+        "b": "Número de sustituciones.",
+        "c": "Requisitos concretos para que el capitán pueda comunicarse con el árbitro.",
         "correcta": "a"
     },
     {
-        "pregunta": "Mientras está eI balón en juego, un jugador que requiere el permiso del árbitro para poder regresar al terreno de juego, vuelve a entrar sin el permiso del árbitro y, cuando está próximo a él, Ie interfiere verbalmente diciéndole: \"EI arbitraje de hoy está siendo malísimo. ¿No ves que me han hecho falta? U. Decisión:",
-        "a": "EI árbitro permitirá que el juego continúe si con esta acción el jugador no interfiere en el juego o en un adversario. Tras el balón estar fuera de juego, amonestará al jugador infractor por protestar una decisión del árbitro y el juego se reanudará conforme a las reglas.",
-        "b": "EI árbitro interrumpirá el juego, amonestará al jugador infractor por protestar una decisión suya, Ie ordenará salir del terreno de juego para que reciba el permiso con el que reingresar al campo y reanudará el juego con un balón a tierra.",
-        "c": "EI árbitro deberá detener el juego, si no pudiera aplicar la ventaja, debiendo expulsar al jugador por recibir una doble amonestación y deberá reanudar eI juego mediante un tiro libre indirecto (en aplicación de la regla 12) a favor del equipo adversario en eI lugar donde se produjo la incorrecciónr conforme a lo estipulado en la regla 13.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un jugador desde fuera de su área de penalti, ejecuta un tiro libre correctamente hacia su meta. EI guardameta no logra evitar que el balón entre en la portería a pesar de tocarlo. ¿Qué decisión toma eI árbitro?",
-        "a": "Concede un saque de esquina.",
-        "b": "Sanciona a ese equipo con un tiro libre indirecto por cesión.",
-        "c": "Concede el gol.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "EI árbitro permite que eI juego continúe aunque un jugador debe ser amonestado. Después detiene el partido para conceder un tiro libre a favor del equipo contra el que se cometió la primera infracción. Un jugador ejecuta eI tiro libre de forma rápida para ganar ventaja. ¿Qué decisión toma el árbitro?",
-        "a": "No permite que se ejecute de forma rápida el tiro libre y amonesta al jugador que cometió la primera infracción antes de que se reanude el juego, reanudando el juego tras hacer sonar el silbato. A menos que el equipo infractor quiera realizar un tiro libre rápido, disponga de una clara ocasión de gol o el árbitro no haya iniciado el procedimiento de sanción disciplinaria. La tarjeta se mostrará en la siguiente interrupción del juego.",
-        "b": "No permite que se ejecute de forma rápida el tiro libre y amonesta al jugador que cometió la primera infracción antes de que se reanude el juego, reanudando el juego tras hacer sonar el silbato. A menos que el equipo no infractor quiera realizar un tiro libre rápido, disponga de una clara ocasión de gol o el árbitro no haya iniciado el procedimiento de sanción disciplinaria. La tarjeta se mostrará en la siguiente interrupción del juego.",
-        "c": "Si se trata de una ocasión manifiesta de gol, deja seguir y amonesta en la siguiente interrupción.",
+        "pregunta": "Un jugador del equipo A recibe un fuerte balonazo en la cabeza tras el despeje de un jugador del equipo B. Este se va al suelo y el árbitro detiene el partido. Al preguntarle si quiere asistencia, comunica que no, que se encuentra bien y se levanta. ¿Cómo actuará el árbitro?",
+        "a": "El jugador deberá salir del terreno de juego puesto que se detuvo el partido a causa de lesión. Deberá reincorporarse al juego transcurrido un minuto después desde la reanudación, siempre y cuando el árbitro autorice su entrada.",
+        "b": "El jugador deberá abandonar el terreno de juego debido a que ha sufrido un caso de conmoción cerebral. Este podrá reincorporarse cuando el árbitro lo autorice, sin necesidad de tener que esperar un minuto desde la reanudación.",
+        "c": "El jugador no deberá abandonar el terreno de juego puesto que ha indicado claramente que no quiere asistencia, por lo que el árbitro reanudará el partido.",
         "correcta": "b"
     },
     {
-        "pregunta": "Un jugador abandona el terreno de juego sin autorización del árbitro estando el balón en juego, el árbitro...",
-        "a": "Detiene el juego salvo ventaja, amonesta al jugador y reanuda con tiro libre indirecto en la línea de demarcación más cercana por donde abandonó.",
-        "b": "Detiene el juego, amonesta al jugador y reanuda con tiro libre directo o penalti donde se hallaba el balón cuando se detuvo eI juego.",
-        "c": "Detiene el juego salvo ventaja, amonesta al jugador y reanuda con un tiro libre indirecto donde se hallaba el balón cuando se detuvo el juego.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Cuándo sería incorrecto suspender definitivamente un partido?",
-        "a": "Cuando el terreno de juego esté impracticable.",
-        "b": "Cuando un equipo está perdiendo de forma deliberada.",
-        "c": "Cuando haya una mala iluminación.",
+        "pregunta": "Una vez el asistente número uno ha indicado que se puede efectuar la sustitución y el árbitro advierte que ya han transcurrido cinco segundos de los diez que tiene el jugador para salir del terreno de juego:",
+        "a": "El árbitro hará sonar el silbato y efectuará la señal de la cuenta atrás de cinco segundos con la mano alzada. Si procede, la cuenta atrás con la mano se podrá acompañar de una cuenta atrás a viva voz.",
+        "b": "El árbitro efectuará la señal de la cuenta atrás de cinco segundos con la mano alzada.",
+        "c": "El árbitro, antes de efectuar la señal de la cuenta atrás de cinco segundos, hará sonar el silbato, siempre y cuando no acompañe la cuenta atrás de la voz alzada.",
         "correcta": "b"
     },
     {
-        "pregunta": "EI árbitro asistente deberá levantar el banderín:",
-        "a": "Cuando se cometa una infracción en sus inmediaciones.",
-        "b": "Cuando se cometa una infracción fuera del campo visual del árbitro.",
-        "c": "Ambas afirmaciones son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Estando el balón en juego, un jugador defensor, dentro de su propia área de penalti y junto al árbitro que también está dentro de ella, Ie insulta. Decisión:",
-        "a": "EI árbitro expulsará al jugador y reanudará eI juego mediante un tiro libre indirecto a favor del equipo adversario desde donde se encontraba eI jugador que insultó al árbitro.",
-        "b": "EI árbitro expulsará al jugador y reanudará el juego mediante un tiro libre directo a favor del equipo adversario desde el lugar donde se encontraba situado el árbitro,",
-        "c": "EI árbitro expulsará al jugador y reanudará el juego mediante un tiro penal a favor del equipo adversario.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Puede un jugador cambiar de puesto con el guardameta durante los tiros desde el punto de penalti para determinar el ganador de un partido?",
-        "a": "Sí, cualquier jugador elegible podrá cambiar de puesto con el guardameta en todo momento siempre que eI árbitro sea advertido y se ponga una camiseta que le diferencie del resto de los jugadores.",
-        "b": "Sí, pero sólo si el guardameta se encuentra lesionado.",
-        "c": "No.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "EI reglamento de la competición debe estipular cuántos sustitutos pueden ser nombrados...",
-        "a": "desde 3 hasta 7.",
-        "b": "desde 3 hasta 15.",
-        "c": "6 jugadores en cada equipo.",
+        "pregunta": "Un jugador se va al suelo y solicita al árbitro asistencia. Este autoriza la entrada y, una vez ha sido brevemente evaluado, le indica que debe permanecer fuera del terreno de juego un minuto desde la reanudación de este. El jugador, tras finalizar el minuto correspondiente a la reanudación, entra por la línea de meta de su propia portería. ¿Qué hará el árbitro?",
+        "a": "Deja que el juego continúe.",
+        "b": "Deja que el juego continúe o señala tiro libre indirecto o directo.",
+        "c": "Deja que el juego continúe o señala tiro libre indirecto.",
         "correcta": "b"
     },
     {
-        "pregunta": "Si durante la ejecución de un saque de esquina el jugador eleva el balón con uno o ambos pies simultáneamente, el árbitro...",
-        "a": "detiene eI juego y sanciona a su equipo con un tiro libre indirecto.",
-        "b": "detiene el juego, amonesta al ejecutor y repite.",
-        "c": "deja que el juego continúe.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un jugador cae en el área de penalti rival durante una pugna por el balón con un contrario. EI árbitro no aprecia infracción y deja seguir el juego. Desde el suelo, el jugador hace el gesto de revisión del VAR por lo que el árbitro:",
-        "a": "Deja seguir eI juego porque no hay insistencia en el gesto.",
-        "b": "Detiene el partido, amonesta al jugador y concede un tiro libre indirecto en contra de su equipo donde se encontraba el balón en el momento de la interrupción.",
-        "c": "Detiene el partido, amonesta al jugador y concede un tiro libre indirecto en contra d su equipo donde se encontraba el jugador en el momento de la reclamación.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes acciones realizadas por un árbitro asistente se considera intervención innecesaria?",
-        "a": "Levantar la bandera cuando un jugador debe ser sancionado por encontrarse en posición de fuera de juego.",
-        "b": "Levantar la bandera por cualquier falta o incorrección que se produzca en eI terreno de juego.",
-        "c": "Informar al árbitro cuando ocurre alguna incorrección u otro incidente fuera del campo visual del árbitro.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Antes del comienzo del partido, el árbitro expulsa a 6 jugadores de un equipo, el árbitro...",
-        "a": "Suspenderá definitivamente eI partido.",
-        "b": "Autorizará a que sean reemplazados por los sustitutos designados y otros jugadores de su equipo que se encuentren en las instalaciones, hasta completar 11 jugadores.",
-        "c": "Autorizará a que sean reemplazados por los sustitutos designados.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Una vez comenzado eI partido, uno de los equipos queda reducido a menos de siete jugadores producto de lesiones y expulsiones. ¿Está el árbitro obligado a suspender el partido o puede continuar?",
-        "a": "Si un equipo tiene menos de siete jugadores debido a que uno o varios jugadores salieron deliberadamente del terreno de juego, eI árbitro no estará obligado a detener el juego y se podrá aplicar la ventaja, pero el partido no deberá reanudarse después de que eI balón haya salido de juego si un equipo no tiene siete jugadores como mínimo.",
-        "b": "EI árbitro debe suspender eI partido en eI momento en eI que un equipo queda con siete jugadores. Las reglas de juego estipulan que un partido no debe comenzar ni continuar cuando un equipo tiene siete jugadores.",
-        "c": "Si un equipo se quedara con menos de siete jugadores, el árbitro deberá decretar el final del mismo y redactar un informe de los hechos a las autoridades competentes.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes afirmaciones no se ajusta al procedimiento para que un jugador pueda abandonar el terreno de juego?",
-        "a": "Un jugador que está en posición de fuera de juego, abandona el terreno de juego para mostrar al árbitro que no está participando en el juego.",
-        "b": "Un jugador defensor abandona eI terreno de juego por su línea de meta para dejar en posición de fuera de juego a un adversario.",
-        "c": "Un jugador lesionado cruza una de las líneas que delimitan el terreno de juego para recibir tratamiento cuando el balón está en juego.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes acciones debe realizar un árbitro asistente cuando se comete una falta por parte de los defensores dentro del área de penalti cerca de su posición y fuera del campo visual del árbitro?",
-        "a": "Debe hacer contacto visual con el árbitro para establecer dónde esté y qué medidas ha tomado.",
-        "b": "Levantar la bandera con la mano derecha y agitarla levemente si el árbitro no ha tomado ninguna medida.",
-        "c": "Todas las respuestas son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Cuando el balón va a entrar en una meta, un espectador entra en el terreno de juego con la intención de evitar el mismo, toca el balón, pero sin evitar que entre en la misma, eI árbitro...",
-        "a": "Concede el gol si el espectador no interfiere en ningún jugador defensor.",
-        "b": "Concede gol si eI espectador no interfiere en ningún jugador.",
-        "c": "Detiene el juego y 10 reanuda siempre con un balón a tierra.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "Un tiro libre indirecto se concede al equipo adversario si un jugador comete una de las siguientes infracciones.",
-        "a": "Tocar el balón deliberadamente con las manos, excepto el guardameta en su propia área de penalti.",
-        "b": "Escupir a un adversario.",
-        "c": "Jugar de forma peligrosa.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "EI uso del Silbato es necesario para:",
-        "a": "En ambos casos será necesario el uso del silbato.",
-        "b": "Reanudar el juego en un tiro libre cuando se requiere que los jugadores estén a una distancia apropiada.",
-        "c": "Reanudar el juego tras señalar un tiro libre.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes señales realizadas por un árbitro asistente es la correcta, cuando el balón traspasa completamente la línea de banda?",
-        "a": "Establecer contacto visual con eI árbitro, aguardar su decisión y señalizar directamente.",
-        "b": "Levantar la bandera siempre con la mano derecha y luego cambiarla en función de la dirección en la que tenga que señalizar.",
-        "c": "Levantar la bandera con la mano izquierda o derecha para indicar la dirección del saque de banda.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un equipo se presenta en el vestuario arbitral con un único uniforme con camisetas sin mangas. ¿Qué decisión toma el árbitro?",
-        "a": "Suspende eI partido al no estar permitidas las camisetas sin mangas.",
-        "b": "Retrasa el comienzo del partido hasta que el equipo en cuestión consiga otra equipación que cumpla con las especificaciones que marcan las Reglas de Juego. En caso contrario, suspenderá eI encuentro.",
-        "c": "Si no se ha podido solucionar el problema, permite que el equipo juegue con esas camisetas y dejará constancia del incidente en el informe del partido.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Quién debe decidir la cantidad de tiempo perdido que se ha de recuperar?",
-        "a": "EI cuarto árbitro.",
-        "b": "EI árbitro.",
-        "c": "EI árbitro junto con los árbitros asistentes.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Quién ejecuta el primer tiro en los tiros desde el punto de penalti para determinar el ganador de un partido o eliminatoria?",
-        "a": "EI equipo que ganó eI sorteo antes de comenzar eI encuentro.",
-        "b": "EI equipo cuyo capitán gane el sorteo decide si ejecuta el primer o el segundo tiro.",
-        "c": "EI equipo que gane el sorteo.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "Un sustituto puede entrar en el terreno de juego...",
-        "a": "Por la línea de banda.",
-        "b": "Por cualquier lugar.",
-        "c": "Por la línea media y durante una interrupción.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿De qué color deben ser las mallas térmicas de los jugadores de un equipo si el pantalón corto de su equipamiento básico es de color blanco y en su parte inferior (dobladillo) es de color negro?",
-        "a": "Blancas, como el color principal del pantalón corto.",
-        "b": "Blancas o negras para todos los jugadores de ese equipo que las utilicen.",
-        "c": "Negras por ser la parte última del pantalón corto y la parte que resulta ser más visible, para todos los jugadores de ese equipo que las utilicen.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Es necesario que al ejecutar un saque de banda el jugador que lo realiza esté de frente al terreno de juego?",
-        "a": "No, la Regla 15 recomienda que la ejecución se realice de frente al terreno de juego.",
-        "b": "No, el jugador puede ejecutar el saque en la forma en que él quiera.",
-        "c": "Sí.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un árbitro sanciona con un tiro libre directo al equipo \"A\". EI equipo \"B\" 10 ejecuta correctamente y el balón entra directamente en la meta. ¿Es válido el gol?",
-        "a": "Sí, a menos que eI árbitro no hubiera tenido tiempo de levantar eI brazo.",
-        "b": "No.",
-        "c": "Sí, si 10 consigue en la meta del equipo A.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "¿Cuál de las siguientes afirmaciones es condición necesaria para efectuar un saque inicial correctamente?",
-        "a": "Todos los jugadores deberán encontrarse en su propia mitad del terreno de juego, pudiendo el ejecutor estar en la parte del terreno de juego del adversario.",
-        "b": "EI árbitro dará la señal, estando el balón en juego en el momento en que es pateado y se mueva con claridad.",
-        "c": "Ambas son correctas.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Un equipo con sólo 7 jugadores es sancionado con un penalti y tras la señal del árbitro para su ejecución, uno de ellos le insulta.-",
-        "a": "EI partido debe detenerse sin permitir el penalti, excepto que la federación nacional de fútbol haya decidido otra cosa al respecto.",
-        "b": "EI penalti debe lanzarse, si es gol se concederá, y tras ello suspende definitivamente el partido ya que es 10 que indica la IFAB.",
-        "c": "EI penalti debe lanzarse, si es gol se concederá, y tras ello suspende definitivamente el partido ya que es 10 que indica el reglamento de la competición.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "EI juego se debe reanudar con tiro libre directo si una persona no autorizada del equipo que marcó un gol se encontraba dentro del terreno de juego. ¿Desde dónde?",
-        "a": "Desde el lugar donde se encontraba la persona no autorizada.",
-        "b": "Desde el área de meta.",
-        "c": "Desde el lugar donde se encontraba el balón cuando fue pateado a gol.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "En posición de fuera de juego, ¿qué partes del cuerpo se incluyen y qué partes no cuentan?",
-        "a": "La cabeza, cuerpo o pies se incluyen y las manos y brazos no.",
-        "b": "La cabeza, cuerpo o pies se incluyen y las manos no.",
-        "c": "EI cuerpo o pies se incluyen y las manos o brazos no.",
-        "correcta": "a"
-    },
-    {
-        "pregunta": "EI concepto de \"interfiriendo en un adversario\" se asocia a...",
-        "a": "realizar una entrada que afecte claramente a la capacidad de movimiento del jugador.",
-        "b": "intentar jugar un balón, y esta acción tenga un impacto en eI adversario.",
-        "c": "disputarle eI balón.",
-        "correcta": "c"
-    },
-    {
-        "pregunta": "Si se mide al nivel del mar, la presión de los balones debe ser entre:",
-        "a": "0,6— 1,1 atmósferas (600 - 1100 g / cm3).",
-        "b": "0,6— 1,1 atmósferas (600 - 1100g / cm2).",
-        "c": "0,5 — 1,1 atmósferas (500 - 1000g / cm3).",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿En cuántas reanudaciones del juego se puede anotar un gol directamente sobre la meta adversaria?",
-        "a": "Cuatro.",
+        "pregunta": "¿Cuántas excepciones establece la Regla 5 para que un jugador tenga que salir del terreno de juego tras ser atendido?",
+        "a": "Seis.",
         "b": "Cinco.",
-        "c": "Tres.",
-        "correcta": "b"
-    },
-    {
-        "pregunta": "¿Deben los árbitros asistentes anotar las incidencias que ocurren en un partido en el que también hay cuarto árbitro?",
-        "a": "Sí.",
-        "b": "Únicamente las amonestaciones y expulsiones.",
-        "c": "No, ya que es responsabilidad del cuarto árbitro.",
+        "c": "Siete.",
         "correcta": "a"
     },
     {
-        "pregunta": "Un jugador, tras efectuar un tiro libre directo correctamente, vuelve a jugar el balón, tras rebotar en el árbitro y antes de que lo hubiera tocado o jugado otro jugador. ¿Qué decisión toma el árbitro?",
-        "a": "Concede un tiro libre en contra del equipo del jugador que tocó dos veces seguidas el balón.",
-        "b": "Concede un balón a tierra al equipo del jugador que ejecutó el tiro libre.",
-        "c": "Ambas respuestas pueden ser correctas.",
+        "pregunta": "Un jugador no tiene la obligación de salir del terreno de juego durante un minuto si:",
+        "a": "El jugador indica que no requiere atención médica, salvo que el juego se haya interrumpido por la lesión.",
+        "b": "Sale voluntariamente del campo durante el juego o en una interrupción del partido, siempre y cuando su salida no retrase la reanudación.",
+        "c": "Todas son correctas.",
         "correcta": "c"
     },
     {
-        "pregunta": "Un jugador que ejecuta un penalti hace fintas antes de patear el balón. ¿Esto está permitido?",
-        "a": "Sí, durante la carrera.",
-        "b": "No, nunca. EI jugador será amonestado por realizar fintas en la ejecución del penalti.",
-        "c": "Sí, en cualquier momento.",
+        "pregunta": "¿Cuál no es una de las excepciones establecidas por la Regla 5 para que un jugador salga del terreno de juego tras haber recibido asistencia?",
+        "a": "Se lesiona un jugador como resultado de una infracción de carácter físico por la cual se amonesta o expulsa al adversario, siempre y cuando la asistencia se realice con rapidez.",
+        "b": "Se ha producido una lesión grave.",
+        "c": "Un guardameta y un jugador de campo chocan y requieren atención médica.",
         "correcta": "a"
+    },
+    {
+        "pregunta": "Para empezar la cuenta atrás de cinco segundos en el momento en que el árbitro decrete que un equipo que debe efectuar un saque de banda o de meta está retrasando deliberadamente la reanudación del juego, el árbitro:",
+        "a": "Deberá indicar con el silbato o avisará que el jugador debe apresurarse y no retrasar la reanudación.",
+        "b": "Hará sonar el silbato y efectuará la señal de la cuenta atrás de cinco segundos con la mano alzada. Si procede, lo podrá acompañar de una cuenta atrás a viva voz.",
+        "c": "Indicará claramente con la mano o el brazo que se efectúe la reanudación. Efectuará la señal de la cuenta atrás de cinco segundos con la mano alzada, de forma regresiva.",
+        "correcta": "b"
+    },
+    {
+        "pregunta": "¿Cuánto ha de medir como mínimo y máximo la línea de banda en partidos internacionales?",
+        "a": "90-120 m.",
+        "b": "90-100 m.",
+        "c": "100-110 m.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Los ocupantes del área técnica:",
+        "a": "Serán establecidos en su cuantía por el reglamento de la competición.",
+        "b": "Deberán permanecer siempre dentro de los límites del área técnica.",
+        "c": "Deberán identificarse antes del inicio del partido de conformidad con el reglamento de la confederación.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "Los postes y el travesaño deberán estar fabricados con materiales:",
+        "a": "Redondeados.",
+        "b": "Adecuados.",
+        "c": "Homologados.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Respecto al área de revisión:",
+        "a": "Podrá haber dos áreas de revisión en un mismo encuentro.",
+        "b": "Deberá estar claramente marcada.",
+        "c": "Todas son correctas.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "El número máximo de suplentes que podrán inscribirse será de:",
+        "a": "De tres a un máximo de quince.",
+        "b": "De tres a un máximo de once, tal y como establece el reglamento de la competición.",
+        "c": "De cinco a un máximo de ocho.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "Existen excepciones al plazo en el cual un jugador que vaya a ser sustituido haya abandonado el terreno de juego:",
+        "a": "Siempre y cuando se produzca una de las excepciones contenidas en la Regla 5.",
+        "b": "Por razones de seguridad.",
+        "c": "Por lesión o razones de seguridad.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Si un jugador que se encontraba fuera del terreno de juego esperando un minuto tras haber sido atendido entra sin la autorización del árbitro, el árbitro:",
+        "a": "Detendrá el juego, salvo que pueda aplicar ventaja, reanudando con un tiro libre directo o indirecto.",
+        "b": "Detendrá el juego y reanudará con un tiro libre directo donde se haya producido la interferencia o con un tiro libre indirecto en la línea de demarcación más cercana por donde entró el jugador.",
+        "c": "Podrá detener el juego o no, reanudando con un tiro libre indirecto donde se halle el balón en el momento en el que se detuvo, puesto que todas las infracciones de entradas al terreno de juego no autorizadas se reanudan de esta manera.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "En caso de infracción referente a eslóganes, mensajes, imágenes y publicidad por parte de los jugadores:",
+        "a": "El jugador será sancionado por el organizador de la competición.",
+        "b": "El jugador será sancionado por el organizador de la competición, la federación nacional de fútbol o la FIFA.",
+        "c": "El jugador o el equipo serán sancionados por el organizador de la competición, la federación nacional de fútbol o la FIFA.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "Cuando se cometa más de una infracción al mismo tiempo, se castigará la infracción más grave en función de:",
+        "a": "La sanción correspondiente.",
+        "b": "La reanudación y la repercusión táctica.",
+        "c": "La sanción, reanudación, gravedad física y repercusión táctica.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "El VAR podrá asistir al árbitro en casos de (señala la incorrecta):",
+        "a": "Tarjeta roja, siempre incluida una segunda amonestación claramente incorrecta.",
+        "b": "Siempre que un saque de esquina sea concedido de forma claramente errónea.",
+        "c": "Confusión de identidad.",
+        "correcta": "b"
+    },
+    {
+        "pregunta": "¿Cuántos miembros del equipo arbitral se pueden designar como máximo para un encuentro, contando los de dentro y fuera del terreno de juego, según la Regla 6?",
+        "a": "Nueve.",
+        "b": "Siete.",
+        "c": "Cinco.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "¿Quién asumirá las funciones del árbitro en caso de que no pueda continuar con su labor?",
+        "a": "El cuarto árbitro.",
+        "b": "El segundo árbitro asistente.",
+        "c": "Quien establezca el reglamento de la competición.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Cuántas tareas tienen principalmente los árbitros asistentes?",
+        "a": "Cuatro.",
+        "b": "Tres.",
+        "c": "Seis.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "El árbitro podrá prolongar cada período para recuperar el tiempo de juego perdido debido a (señala la incorrecta):",
+        "a": "Atención o retirada de jugador lesionado.",
+        "b": "Sanciones disciplinarias.",
+        "c": "Goles marcados.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Cuántas posibles reanudaciones existen?",
+        "a": "Ocho.",
+        "b": "Seis.",
+        "c": "Siete.",
+        "correcta": "a"
+    },
+    {
+        "pregunta": "En caso de una reanudación de balón a tierra, el árbitro otorgará la posesión a:",
+        "a": "Ante un jugador del equipo que lo tocó por última vez.",
+        "b": "Ante un jugador del equipo que habría conservado o ganado la posesión.",
+        "c": "Ambas pueden ser correctas.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "En la reanudación de un balón a tierra:",
+        "a": "Se dejará caer en el lugar en el que se produjo la interferencia o contacto. Siempre.",
+        "b": "El balón deberá tocar el suelo en el lugar en el que se encontraba cuando se detuvo el juego.",
+        "c": "Siempre que impacte un árbitro o un agente externo, el balón deberá tocar el suelo en el lugar donde se encontraba después de haberse producido dicho impacto.",
+        "correcta": "b"
+    },
+    {
+        "pregunta": "Si un balón a tierra en el cual no se han producido más de dos toques entra en una portería:",
+        "a": "Se reanudará con un saque de meta o saque de esquina.",
+        "b": "Se concederá gol.",
+        "c": "Ambas pueden ser correctas.",
+        "correcta": "c"
+    },
+    {
+        "pregunta": "¿Cuál es la regla más corta de las Reglas de Juego?",
+        "a": "Regla 8.",
+        "b": "Regla 9.",
+        "c": "Regla 10.",
+        "correcta": "b"
     }
 ]
